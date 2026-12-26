@@ -1,4 +1,4 @@
-<!doctype html><html lang="cs"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Velthara V0.25.3</title><style>*{box-sizing:border-box}body{margin:0;background:#101f1b;color:#e8e9d8;font:16px system-ui}header{padding:30px;background:linear-gradient(120deg,#284a39,#142820);border-bottom:1px solid #85794d}h1,h2{font-family:Georgia;color:#e8d59b}h1{letter-spacing:5px;margin:0}main{max-width:950px;margin:auto;padding:20px}nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}button,input,textarea,select{font:inherit;color:inherit;background:#203a30;border:1px solid #68816b;border-radius:8px;padding:12px}button{cursor:pointer}button:hover{background:#365747}button:disabled{opacity:.45;cursor:not-allowed}section{background:#192e26;border:1px solid #405b48;border-radius:14px;padding:20px;margin:12px 0}label{display:block;color:#b9cbb9;margin:10px 0}input,textarea{width:100%;margin-top:5px}textarea{min-height:110px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}.gold{color:#e8d59b}small{color:#a7b9a9}.line{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px;border-bottom:1px solid #405b48}.line input{width:auto}canvas{width:100%;background:#10231d;border-radius:10px;touch-action:none}img{max-width:100%}.sheetScroll{overflow:auto;margin-top:12px}.dexSheet{position:relative;min-width:700px;width:100%;container-type:inline-size}.sheetBg{display:block;width:100%;height:auto}.dexSheet input{position:absolute;margin:0;padding:0 2px;border:0;border-radius:3px;background:transparent;color:#10243b;text-align:center;line-height:1;min-width:0}.dexSheet input:focus{outline:2px solid #00a7e8;background:#e8faff}.portrait{position:absolute;left:11.1%;top:13.8%;width:18%;height:17%;object-fit:contain}#photoFile[hidden]{display:none}
+<!doctype html><html lang="cs"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Velthara V0.25.4</title><style>*{box-sizing:border-box}body{margin:0;background:#101f1b;color:#e8e9d8;font:16px system-ui}header{padding:30px;background:linear-gradient(120deg,#284a39,#142820);border-bottom:1px solid #85794d}h1,h2{font-family:Georgia;color:#e8d59b}h1{letter-spacing:5px;margin:0}main{max-width:950px;margin:auto;padding:20px}nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}button,input,textarea,select{font:inherit;color:inherit;background:#203a30;border:1px solid #68816b;border-radius:8px;padding:12px}button{cursor:pointer}button:hover{background:#365747}button:disabled{opacity:.45;cursor:not-allowed}section{background:#192e26;border:1px solid #405b48;border-radius:14px;padding:20px;margin:12px 0}label{display:block;color:#b9cbb9;margin:10px 0}input,textarea{width:100%;margin-top:5px}textarea{min-height:110px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}.gold{color:#e8d59b}small{color:#a7b9a9}.line{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px;border-bottom:1px solid #405b48}.line input{width:auto}canvas{width:100%;background:#10231d;border-radius:10px;touch-action:none}img{max-width:100%}.sheetScroll{overflow:auto;margin-top:12px}.dexSheet{position:relative;min-width:700px;width:100%;container-type:inline-size}.sheetBg{display:block;width:100%;height:auto}.dexSheet input{position:absolute;margin:0;padding:0 2px;border:0;border-radius:3px;background:transparent;color:#10243b;text-align:center;line-height:1;min-width:0}.dexSheet input:focus{outline:2px solid #00a7e8;background:#e8faff}.portrait{position:absolute;left:11.1%;top:13.8%;width:18%;height:17%;object-fit:contain}#photoFile[hidden]{display:none}
 :root{color-scheme:dark;--cyan:#59dfff;--red:#ed3b49;--muted:#91a9c5;--panel:#111f34}body{background:radial-gradient(ellipse at 85% 0%,#193956 0,transparent 45%),#080f1d;color:#eaf4ff;font:15px system-ui;min-height:100vh}body:before{content:'';position:fixed;inset:0;pointer-events:none;background-image:linear-gradient(#69cfff08 1px,transparent 1px),linear-gradient(90deg,#69cfff08 1px,transparent 1px);background-size:32px 32px;z-index:-1}header{position:relative;padding:26px 32px 24px 105px;background:linear-gradient(115deg,#991e30,#db3443 22%,#142b46 22.3%,#101d31 75%,#233d58);border-bottom:3px solid #53d9ff;box-shadow:0 6px 35px #0008;overflow:hidden}header:before{content:'';position:absolute;left:26px;top:28px;width:54px;height:54px;border:6px solid #aebdd0;border-radius:50%;background:radial-gradient(circle at 35% 25%,white,#57dfff 15%,#1677aa 50%,#08243c 75%);box-shadow:0 0 20px #6de6ff}header:after{content:'REGION NETWORK  /  V.03';position:absolute;right:28px;top:28px;font-size:10px;letter-spacing:3px;color:#8fb6d3}h1,h2{font-family:system-ui;color:#eaf7ff}h1{font-size:clamp(28px,5vw,46px);font-weight:900;letter-spacing:7px;text-shadow:0 0 25px #5edbff55}header p{margin:4px 0;color:#a6d9f0;letter-spacing:2px;text-transform:uppercase;font-size:12px}small{color:var(--muted)}main{max-width:1450px;display:grid;grid-template-columns:255px minmax(0,1fr);gap:22px;padding:24px;margin:auto;align-items:start}aside{position:sticky;top:16px;background:linear-gradient(160deg,#1b304a,#101a2b);border:1px solid #395c79;border-top:3px solid var(--red);padding:16px;border-radius:8px;box-shadow:0 12px 30px #0005}aside label{font-size:11px;letter-spacing:2px;text-transform:uppercase}aside select{width:100%;margin-top:8px}nav{display:flex;flex-direction:column;gap:6px;margin:16px 0 0}nav button{text-align:left;position:relative;padding:13px 10px;background:#102239;border:1px solid #29455e;font-size:13px;border-radius:5px}nav button.active{border-color:var(--cyan);background:linear-gradient(90deg,#174a67,#142b43);box-shadow:inset 3px 0 var(--cyan),0 0 12px #38cfff22}nav button:disabled{opacity:.55}button,input,textarea,select{background:#0b1a2c;border:1px solid #426481;color:#eaf4ff;border-radius:5px}button:hover:not(:disabled){background:#21435d;border-color:var(--cyan);box-shadow:0 0 14px #4bdcff25}button{transition:background .2s,border .2s,box-shadow .2s}section{background:linear-gradient(135deg,#162b43,#101d30);border:1px solid #3b5c78;border-top:3px solid var(--red);border-radius:8px;padding:22px;box-shadow:0 12px 35px #0004;animation:enter .25s ease-out}section h2{margin-top:0;font-size:23px;letter-spacing:1px}label{color:#b4cde5}.line{border-color:#304b66}.gold{color:#ffdc80}.hero{position:relative;overflow:hidden;padding:24px;background:linear-gradient(120deg,#1c3e60,#10233b 70%);border:1px solid #47708f;border-left:5px solid var(--red);border-radius:8px;display:flex;gap:20px;align-items:center}.hero:after{content:'';position:absolute;right:-50px;top:-75px;width:250px;height:250px;border:24px solid #63dfff0c;border-radius:50%;box-shadow:0 0 0 20px #63dfff08;pointer-events:none}.avatar{width:78px;height:78px;flex-shrink:0;border:2px solid #59dfff;background:#09192c;border-radius:14px;display:grid;place-items:center;font-size:34px;overflow:hidden;box-shadow:0 0 20px #54dfff30}.avatar img{width:100%;height:100%;object-fit:contain}.hero h2{margin:3px 0;font-size:27px}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--cyan);font-weight:800}.stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}.stat{padding:7px 12px;background:#09192c;border:1px solid #365a76;border-radius:5px;font-size:12px}.stat b{color:#72e3ff}.stat.coin b{color:#ffdc80}.sheetScroll{border:1px solid #47718e;border-radius:9px}.dexSheet input{color:#10243b;background:transparent}.dexSheet input:focus{background:#e8faff}.inventoryGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:20px}.inventoryGrid .line{display:flex;flex-direction:column;align-items:stretch;background:#0c1b2e;border:1px solid #355675;border-radius:8px;text-align:center;padding:15px;overflow-wrap:anywhere}.inventoryGrid .line:before{content:'◈';font-size:30px;color:var(--cyan)}.inventoryGrid button{font-size:12px;padding:8px}.footer{margin-top:18px;font-size:10px;color:#7f9db8;letter-spacing:1px}.mission{padding:18px;border:1px solid #3b5c78;background:linear-gradient(130deg,#203e5a,#101d30);border-radius:8px;margin:8px 0}.mission h3{margin:0 0 6px}.mission small{display:block}.mission.locked{opacity:.65}.mission button{margin-top:10px}.pulse{display:inline-block;width:7px;height:7px;background:#58dfff;border-radius:50%;box-shadow:0 0 10px #58dfff;animation:pulse 2s infinite}@keyframes pulse{50%{opacity:.35}}@keyframes enter{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:none}}@media(max-width:760px){header{padding:22px 15px 20px 82px}header:before{left:16px;width:43px;height:43px;top:24px}header:after{display:none}main{display:block;padding:12px}aside{position:static;margin-bottom:14px}nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}section{padding:12px}.hero{padding:15px;gap:12px}.avatar{width:58px;height:58px}.hero h2{font-size:22px}.stats{gap:5px}.stat{padding:5px 7px}.dexSheet{min-width:700px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 body{background:linear-gradient(90deg,#170c25e8 0%,#21102aee 25%,#20102ac9 65%,#21102a22 100%),none right center/auto 100vh fixed no-repeat,#190c25;color:#fcebf7}body:before{display:none}header{padding:0;background:#190c25 none center/contain no-repeat;height:clamp(115px,15vw,220px);border:0;box-shadow:none}header:before,header:after,header p,header small{display:none}header h1{position:absolute;clip-path:inset(100%)}main{max-width:1450px;grid-template-columns:280px minmax(0,850px);justify-content:start;gap:24px;padding:12px 24px}aside{background:linear-gradient(150deg,#431126,#210c29 75%);border:3px ridge #a95179;border-radius:20px 20px 45px 45px;padding:22px 15px 65px;box-shadow:0 0 25px #a92e8455,inset 0 0 35px #0e0618}nav{gap:15px}nav button{background:linear-gradient(145deg,#641b3c,#300b29);border:2px solid #a34a71;clip-path:polygon(5% 0,95% 0,100% 15%,100% 85%,95% 100%,5% 100%,0 85%,0 15%);border-radius:0;font:700 19px Georgia;padding:19px 13px;color:#fff0f8;text-shadow:0 2px 3px #000}nav button.active{background:linear-gradient(135deg,#9a244d,#4e123a);border-color:#ffc1df;box-shadow:inset 0 0 15px #f865ab,0 0 15px #ec63a9}button,input,textarea,select{background:#2b102f;border-color:#985478;color:#fff0fa}button:hover:not(:disabled){background:#632044;border-color:#e4a0f4}section,.hero{background:linear-gradient(135deg,#39132edb,#21102de8);border:1px solid #a95a8a;border-top:3px solid #b94a79;box-shadow:0 0 24px #a2358a33;border-radius:12px}section h2,.hero h2{font-family:Georgia;color:#ffe4f6}.eyebrow,small,label,.footer{color:#dcb4df}.stat,.inventoryGrid .line,.mission{background:#2a112e;border-color:#92537e}.stat b{color:#e6b9ff}.avatar{border-color:#c384f2;background:#29102f}.sheetScroll{border-color:#b95183}.dexSheet{min-width:0}.dexSheet input{color:#10243b;background:transparent}.sheetScroll{overflow:auto}.sheetBg{width:100%}.dexSheet input:focus{background:#e8faff}.hero{padding:12px 18px}.hero h2{font-size:23px}#demo{margin-top:24px;font-size:12px}#demo summary{cursor:pointer;color:#dcb4df}#demo label{letter-spacing:0;text-transform:none} @media(max-width:760px){header{height:125px}main{display:block;padding:10px}aside{padding:12px}nav{gap:8px}nav button{font-size:15px;padding:12px 8px}.dexSheet{min-width:650px}body{background-size:auto 100vh}} 
@@ -67,7 +67,7 @@ header{background:none!important;mask-image:none!important;-webkit-mask-image:no
 #fightPortraitPreview .enemy-portrait{width:160px;max-width:100%}
 @media(max-width:550px){.fight-enemy-card{gap:9px}.enemy-portrait{flex-basis:76px;width:76px}}
 .fight-ac{display:block;width:fit-content;margin:6px 0;padding:4px 9px;border:1px solid #a68bb6;border-radius:6px;background:#392345;color:#f5ddff;font-weight:700;font-size:.95rem}
-</style><header><h1>VELTHARA</h1></header><div id="online"><section><h2>Velthara · V0.25.3</h2><div id="login"><form id="auth"><label>E-mail<input id="email" type="email" autocomplete="email" required></label><label>Heslo<input id="password" type="password" autocomplete="current-password" minlength="6" required></label><button>Přihlásit se</button> <button type="button" id="register">Registrovat se</button></form></div><p id="status" role="status">Načítání…</p><button id="refresh">Obnovit</button> <button id="logout" hidden>Odhlásit se</button></section><div id="app"></div></div><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+</style><header><h1>VELTHARA</h1></header><div id="online"><section><h2>Velthara · V0.25.4</h2><div id="login"><form id="auth"><label>E-mail<input id="email" type="email" autocomplete="email" required></label><label>Heslo<input id="password" type="password" autocomplete="current-password" minlength="6" required></label><button>Přihlásit se</button> <button type="button" id="register">Registrovat se</button></form></div><p id="status" role="status">Načítání…</p><button id="refresh">Obnovit</button> <button id="logout" hidden>Odhlásit se</button></section><div id="app"></div></div><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const client=window.supabase?.createClient('https://tmsiikqtfuknkcmswppz.supabase.co','sb_publishable_OpZIFm5DD084SuRlIXjGug_Ac8LuoGc');
 let profile,session; const msg=s=>$('status').textContent=s; const check=r=>{if(r.error)throw Error(r.error.message);return r.data};
 async function load(){clearInterval(visibilityTimer);++renderEpoch;stopGame();try{if(!client)throw Error('Knihovna Supabase se nenačetla.');session=check(await client.auth.getSession()).session; $('login').hidden=!!session;$('logout').hidden=!session;$('app').replaceChildren();if(!session){msg('Přihlas se nebo vytvoř účet.');return}profile=check(await client.from('velthara_profiles').select('id,display_name,role,pokemon,approval_status').eq('id',session.user.id).maybeSingle());if(!profile||profile.approval_status!=='approved'){msg('Účet čeká na schválení DM.');return}msg('Přihlášen: '+profile.display_name);if(profile.role==='dm')await dm();else await player()}catch(e){msg(e.message)}}
@@ -107,7 +107,7 @@ async function player(){
  const v=$('view'),a=r.sheet||{};
  const stats=Object.entries({Level:r.level,HP:(r.hp??'–')+' / '+(r.max_hp??'–'),AC:sheetAC(r)??'–',XP:(r.xp??0)+' / '+(r.xp_to_next_level??'–'),Coiny:r.coins}).map(([k,val])=>'<span class="stat">'+k+' <b'+(k==='AC'?' id="sheetACStat"':'')+'>'+esc(val)+'</b></span>').join('');
  if(playerPage==='Souboj'){await fightPlayer(v,r,battle);return}
- if(playerPage==='Obsah'){renderPlayerContent(v,visibleContent);await refreshAttemptControls();return}
+ if(playerPage==='Obsah'){renderPlayerContent(v,visibleContent,r);await refreshAttemptControls();return}
  if(playerPage==='Moje postava'){
  v.innerHTML='<div class="hero"><div class="avatar">◉</div><div><div class="eyebrow">HRÁČSKÝ PROFIL</div><h2>'+esc(currentSpecies(r))+'</h2><div class="stats">'+stats+'</div></div></div><section><h2>Character sheet</h2><small>Vyplň vlastní údaje a ulož je. Obranu (AC) zadej jako kladné celé číslo; automaticky se zobrazí v souboji. Level, HP a XP spravuje DM. Útoky a ability vybírej pod kartou postavy.</small><div class="sheetScroll"><div class="dexSheet" id="dexSheet"><img class="sheetBg" src="'+sheetImage+'" alt="Character sheet"></div></div><p><label>Portrét (PNG, JPEG nebo WebP, max. 500 kB)<input type="file" id="photoFile" accept="image/png,image/jpeg,image/webp"></label><button id="removePhoto" type="button">Odebrat portrét</button></p><button id="saveSheet">Uložit postavu</button><p id="sheetStatus" aria-live="polite"></p></section>';
  let values={...a,Jméno:a.Jméno??currentSpecies(r),Level:r.level,XP:r.xp,'Aktuální HP':r.hp,'Maximální HP':r.max_hp};if(r.v022_species){const t=fightTypesFor(r);values.Typ=t[0];values['Typ 2']=t[1];}for(let i=0;i<4;i++){let m=r.moves?.[i];if(m?.id){values['Útok '+(i+1)+' – Název']=m.name;values['Útok '+(i+1)+' – Typ']=m.type;values['Útok '+(i+1)+' – PP']=m.pp+'/'+m.max_pp;values['Útok '+(i+1)+' – Poškození / Efekt']=m.description||'';}}
@@ -161,7 +161,7 @@ async function refreshAttemptControls(){
   for(const [id,control] of attemptControls)renderAttemptControl(control,remainingAttempts(quotas.find(q=>q.content_id===id)));
  }catch(e){if(epoch!==renderEpoch||owner!==attemptOwner||version!==attemptFetchVersion)return;for(const control of attemptControls.values()){control.button.disabled=true;control.meta.textContent='Pokusy nelze ověřit'};msg('Nepodařilo se ověřit pokusy: '+errorText(e))}
 }
-async function playLimitedGame(r,i,button,meta){
+async function playLimitedGame(r,i,button,meta,avatar){
  if(attemptBusy||button.disabled)return;
  const owner=profile.id,epoch=renderEpoch;
  attemptBusy=true;++attemptFetchVersion;for(const control of attemptControls.values())control.button.disabled=true;
@@ -170,24 +170,25 @@ async function playLimitedGame(r,i,button,meta){
   if(owner!==profile?.id||epoch!==renderEpoch||playerPage!=='Obsah')return;
   const control=attemptControls.get(r.id);if(control)renderAttemptControl(control,Number(left));
   msg('Pokus zahájen. Zbývá: '+left);
-  const host=$('gamePreview');if(host)startGame(i,host,false,started.receipt);
+  const host=$('gamePreview');if(host)startGame(i,host,false,started.receipt,avatar);
  }catch(e){msg(errorText(e))}
  finally{attemptBusy=false;if(owner===profile?.id&&epoch===renderEpoch){for(const control of attemptControls.values())if(Number.isInteger(control.remaining))renderAttemptControl(control,control.remaining);await refreshAttemptControls()}}
 }
-function renderPlayerContent(v,rows){
+function renderPlayerContent(v,rows,character){
+ const avatar=runnerAvatar(character);
  v.innerHTML='<section><h2>Odemčený obsah</h2><div id="visibleContent"></div></section><div id="gamePreview"></div>';
  const container=$('visibleContent');attemptControls.clear();attemptOwner=profile.id;
  const sorted=[...rows].sort((a,b)=>String(a.chapter??'').localeCompare(String(b.chapter??''),'cs')||String(a.title).localeCompare(String(b.title),'cs'));
  const groups=new Map();
  function make(r,parent){let d=document.createElement('div');d.className='mission';let h=document.createElement('h3');h.textContent=r.title;d.append(h);if(r.description){let p=document.createElement('p');p.style.whiteSpace='pre-wrap';p.textContent=r.description;d.append(p)}
  const i=gameKeys.indexOf(r.data?.game_key);
- if(i>=0){let meta=document.createElement('p');meta.className='playerAttemptCount';meta.textContent='Načítání pokusů…';d.append(meta);let b=document.createElement('button');b.textContent='Hrát';b.disabled=true;attemptControls.set(r.id,{button:b,meta,remaining:null});b.onclick=()=>playLimitedGame(r,i,b,meta);d.append(b);let p=document.createElement('small');p.textContent='Pokus se odečte při spuštění, i když hru ukončíš.';d.append(p)}
+ if(i>=0){let meta=document.createElement('p');meta.className='playerAttemptCount';meta.textContent='Načítání pokusů…';d.append(meta);let b=document.createElement('button');b.textContent='Hrát';b.disabled=true;attemptControls.set(r.id,{button:b,meta,remaining:null});b.onclick=()=>playLimitedGame(r,i,b,meta,avatar);d.append(b);let p=document.createElement('small');p.textContent='Pokus se odečte při spuštění, i když hru ukončíš.';d.append(p)}
  const stall=market().find(x=>x.name===r.title);if(stall){let p=document.createElement('p');p.textContent=stall.npc+' · nabídka';d.append(p);for(const [n,c] of stall.items){let line=document.createElement('div');line.className='line';line.textContent=n+' · '+c+' 🪙';d.append(line)}let small=document.createElement('small');small.textContent='Nákupy zatím spravuje DM.';d.append(small)}
  parent.append(d);return d}
  for(const r of sorted.filter(r=>!r.festival_id)){const group=document.createElement('div');group.className='mission';const heading=document.createElement('div');heading.className='eyebrow';heading.textContent=r.chapter??'';group.append(heading);container.append(group);groups.set(r.id,make(r,group))}
  let pending=sorted.filter(r=>r.festival_id);for(let n=0;n<sorted.length&&pending.length;n++){const next=[];for(const r of pending){const parent=groups.get(r.festival_id);if(parent)groups.set(r.id,make(r,parent));else next.push(r)}if(next.length===pending.length)break;pending=next}
 }
-function startGame(i,host,dmMode,receipt=null){
+function startGame(i,host,dmMode,receipt=null,avatar=null){
  stopGame();host.innerHTML='<section><h2>'+esc(games[i])+'</h2><p>'+esc(help[i])+'</p><div id="arena"></div></section>';
  const arena=$('arena');let done=false;
  [chaos,fruit,runner,runes,maze][i](arena,(score,reward,details={})=>{
@@ -205,7 +206,7 @@ function startGame(i,host,dmMode,receipt=null){
   }catch(e){payout.textContent='Odměnu se nepodařilo potvrdit: '+errorText(e);retry.hidden=false}
   finally{saving=false;retry.disabled=false}}
   retry.onclick=pay;pay();
- });
+ },i===2?avatar:undefined);
  if(i===2||i===4)lockArena(arena);else host.scrollIntoView({block:'nearest'});
 }
 
@@ -504,7 +505,21 @@ function runnerStep(s,dt,actualTime=null){
  if(s.time>=RUNNER_DURATION)s.finished=true;
 }
 function runnerReward(s){return Math.min(15,Math.floor(s.coins/3))}
-function runner(el,end){
+function runnerAvatar(character){
+ const name=String(character?.v022_species||character?.pokemon||'DM').trim()||'Postava';
+ const photo=character?.sheet?.photo;
+ return {name,photo:typeof photo==='string'&&photo.length<=670000&&/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(photo)?photo:null};
+}
+function runner(el,end,avatar=null){
+ const identity=avatar||{name:'DM',photo:null};
+ const letters=Array.from(identity.name||'Postava').slice(0,2).join('').toLocaleUpperCase('cs');
+ let sprite=null,portraitReady=false;
+ if(identity.photo){
+  sprite=new Image();
+  sprite.onload=()=>{portraitReady=sprite.naturalWidth>0&&sprite.naturalHeight>0};
+  sprite.onerror=()=>{portraitReady=false};
+  sprite.src=identity.photo;
+ }
  const s=runnerState();let frame=0,stopped=false,last=null,count=2.2,gesture=null;const startAt=performance.now()+2200;
  el.classList.add('runnerArena');
  el.innerHTML='<div class="runnerHud" id="runnerHud"><span id="runnerTime">35 s</span><span id="runnerLife">♥ ♥</span><span id="runnerCoins">🪙 0</span></div><canvas class="runnerCanvas" width="540" height="600" aria-label="Tři lesní dráhy. Žluté coiny sbírej, červené překážky obcházej."></canvas><div class="runnerKeys"><button type="button" data-lane="left" aria-label="Pohyb doleva">◀</button><button type="button" data-lane="right" aria-label="Pohyb doprava">▶</button></div><div class="runnerHint">Šipky, swipe nebo klepnutí do dráhy · 🪙 sbírej · ! vyhýbej se</div>';
@@ -543,10 +558,26 @@ function runner(el,end){
    }
    const a=RUNNER_LANES[row.safe];circle(a,y,24,'#553c13');circle(a,y,20,'#f2c65d');outline(a,y,20,'#fff2a1',3);textAt('+1',a,y,18,'#40250a');
   }
-  const p=RUNNER_LANES[s.lane];circle(p,RUNNER_PLAYER_Y+8,32,'#140f21');circle(p,RUNNER_PLAYER_Y,29,s.hitFlash>0?'#b63d60':'#5845a6');outline(p,RUNNER_PLAYER_Y,29,s.coinFlash>0?'#ffe77c':'#dbbeff',4);
-  // Original enchanted paw emblem; instantly recognizable on all devices.
-  circle(p-11,RUNNER_PLAYER_Y-8,5,'#fff1ff');circle(p,RUNNER_PLAYER_Y-12,5,'#fff1ff');circle(p+11,RUNNER_PLAYER_Y-8,5,'#fff1ff');
-  x.fillStyle='#fff1ff';x.beginPath();x.ellipse(p,RUNNER_PLAYER_Y+7,13,10,0,0,Math.PI*2);x.fill();
+  const p=RUNNER_LANES[s.lane],bob=count>0?0:Math.sin(s.distance*.12)*2,cy=RUNNER_PLAYER_Y+bob;
+  // Personal portrait token stays within one lane; collision position is unchanged.
+  x.fillStyle='#140f21';x.beginPath();x.ellipse(p,RUNNER_PLAYER_Y+37,32,8,0,0,Math.PI*2);x.fill();
+  x.save();
+  const avatarPath=()=>{x.beginPath();if(typeof x.roundRect==='function')x.roundRect(p-40,cy-40,80,80,14);else x.rect(p-40,cy-40,80,80)};
+  avatarPath();
+  x.fillStyle=s.hitFlash>0?'#8f3352':'#34244d';x.fill();
+  x.clip();
+  if(portraitReady){
+   const ratio=Math.min(74/sprite.naturalWidth,74/sprite.naturalHeight);
+   const w=sprite.naturalWidth*ratio,h=sprite.naturalHeight*ratio;
+   x.drawImage(sprite,p-w/2,cy-h/2,w,h);
+  }else{
+   textAt(letters,p,cy-5,28,'#fff1ff');
+   const label=Array.from(identity.name||'Postava').slice(0,12).join('');
+   x.font='bold 11px system-ui';x.textAlign='center';x.textBaseline='middle';x.fillStyle='#dfc5fc';x.fillText(label,p,cy+21,72);
+  }
+  x.restore();
+  x.strokeStyle=s.hitFlash>0?'#ff668c':s.coinFlash>0?'#ffe77c':'#dbbeff';x.lineWidth=4;
+  avatarPath();x.stroke();
   if(s.hitFlash>0){x.strokeStyle='#ff668c';x.lineWidth=8;x.strokeRect(4,4,532,592)}
   if(count>0){fill('#161122c9',68,190,404,156);textAt('PŘIPRAV SE',270,225,25,'#efe0ff');textAt(String(Math.ceil(count)),270,290,51,'#fce58c')}
   timeEl.textContent=Math.ceil(RUNNER_DURATION-s.time)+' s';lifeEl.textContent='♥'.repeat(s.life)+'♡'.repeat(2-s.life);lifeEl.setAttribute('aria-label','Životy: '+s.life);coinsEl.textContent='🪙 '+s.coins;
@@ -570,7 +601,7 @@ function runner(el,end){
  el.querySelector('[data-lane="left"]').onclick=()=>move(-1);
  el.querySelector('[data-lane="right"]').onclick=()=>move(1);
  window.addEventListener('keydown',key);
- cleanup=()=>{stopped=true;cancelAnimationFrame(frame);gesture=null;window.removeEventListener('keydown',key);el.classList.remove('runnerArena')};
+ cleanup=()=>{stopped=true;cancelAnimationFrame(frame);gesture=null;if(sprite){sprite.onload=null;sprite.onerror=null}window.removeEventListener('keydown',key);el.classList.remove('runnerArena')};
  draw();frame=requestAnimationFrame(tick);
 }
 
